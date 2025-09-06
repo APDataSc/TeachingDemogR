@@ -1,0 +1,31 @@
+---
+title: "Distance Conversion Examples"
+output: rmarkdown::html_vignette
+vignette: >
+  %\VignetteIndexEntry{Distance Conversion Examples}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
+---
+
+```{r, include = FALSE}
+knitr::opts_chunk$set(
+  collapse = TRUE,
+  comment = "#>"
+)
+```
+
+```{r setup}
+library(TeachingDemogR)
+```
+
+# Convert feet to meters
+
+We can use the package to convert 5 feet into meters as follows.
+
+```{r dist-example}
+dist_result <- dist_converter(dist_value = 5,
+                                unit_from = "meters",
+                                unit_to = "feet")
+```
+
+Five feet is `r dist_result` meters.

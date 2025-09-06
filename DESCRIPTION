@@ -1,0 +1,19 @@
+Package: TeachingDemogR
+Title: Package to teach demographic thecniques
+Version: 0.0.0.9000
+Authors@R: 
+    person("Andrés", "Peña M.", , "agpena@colmex.mx", role = c("aut", "cre"))
+Description: This package is intented to tech some formal demograpkic techniques.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2
+Depends: 
+    R (>= 3.5)
+LazyData: true
+Imports: 
+    data.table (>= 1.17.8)
+Suggests: 
+    knitr,
+    rmarkdown
+VignetteBuilder: knitr
