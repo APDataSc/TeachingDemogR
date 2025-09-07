@@ -17,3 +17,5 @@ Suggests:
     knitr,
     rmarkdown
 VignetteBuilder: knitr
+URL: https://github.com/APDataSc/TeachingDemogR
+BugReports: https://github.com/APDataSc/TeachingDemogR/issues
